@@ -26,6 +26,13 @@ The best way to get started is to thumb through the [**Assembly Instructions**](
 
 Then head over to the [**Wiki**](https://jubilee3d.com/index.php?title=Main_Page) to start gathering tools and deciding which parts to buy and which parts to make.
 
+For the machined aluminum parts below, use the part numbers to match supplier listings to the drawings.
+
+| Part | Mandala Rose Works part number | Assembly guide | Drawing |
+| --- | --- | --- | --- |
+| [Aluminum crossbar](https://mandalaroseworks.com/products/jubilee-crossbar) | `041-CRS-02-M61-MRW` | [Crossbar assembly](frame/assembly_instructions/frame/041_aluminum_crossbar_assembly_instructions.pdf) | [Crossbar drawing](frame/fabrication_exports/machined_parts/crossbar/aluminum_crossbar/041-CRS-02-XXX-XXX.pdf) |
+| [Aluminum stepper mounts](https://mandalaroseworks.com/products/jubilee-aluminum-stepper-mounts) | `021-LMP-02-M61-MRW` (left), `021-RMP-02-M61-MRW` (right) | [Motor plate assembly](frame/assembly_instructions/frame/021_aluminum_motor_plate_assembly.pdf) | [Motor plate drawing](frame/fabrication_exports/machined_parts/motor_plates/021-XMP-02-XXX-XXX.pdf) |
+
 ### Downloading
 There are 3 ways to work with the Jubilee source files: with and without history.
 * To download the latest stable release without history, head to the [Releases](https://github.com/machineagency/jubilee/releases) page and download the latest release.
