@@ -390,7 +390,7 @@ The following parts were tweaked for aesthetics:
 ## rel/jubilee_2.0.1 - Mar 10, 2020
 
 ### Major Fixes/Updates from 2.0
-- The [Aluminum Crossbar](https://www.mandalaroseworks.com/jubilee/crossbar) is now available from Mandala Rose Works for $80. It is now the default in the BOM. Should you choose to upgrade from the carbon fiber crossbar, you will need to:
+- The [Aluminum Crossbar](https://mandalaroseworks.com/products/jubilee-crossbar) is now available from Mandala Rose Works for $80. It is now the default in the BOM. Should you choose to upgrade from the carbon fiber crossbar, you will need to:
     - Print the latest [Right Motor Plate Spacer](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/right_motor_corner_bracket_spacer.STL)
     - Print the [X Limit Trigger](https://github.com/machineagency/jubilee/blob/master/frame/upgrades/aluminum_crossbar/fabrication_exports/stls/x_limit_trigger.STL)
     - purchase 1x M3, 10mm standoff from [McMaster-Carr](https://www.mcmaster.com/95947a006)
